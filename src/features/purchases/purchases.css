@@ -1,0 +1,44 @@
+.purchases-page {
+  gap: 20px;
+}
+
+.purchases-filters {
+  grid-template-columns:
+    minmax(210px, 1.7fr)
+    minmax(150px, 0.9fr)
+    minmax(180px, 0.95fr)
+    repeat(2, minmax(135px, 0.72fr))
+    minmax(165px, 0.95fr);
+}
+
+.purchases-detail-lines > li {
+  grid-template-columns: minmax(150px, 1.45fr) repeat(2, minmax(100px, 0.7fr));
+}
+
+@media (max-width: 1400px) {
+  .purchases-filters {
+    grid-template-columns: minmax(200px, 1.4fr) repeat(2, minmax(140px, 0.8fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .purchases-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .purchases-filters > .livestock-search,
+  .purchases-filters > .livestock-sort {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 440px) {
+  .purchases-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .purchases-filters > .livestock-search,
+  .purchases-filters > .livestock-sort {
+    grid-column: auto;
+  }
+}

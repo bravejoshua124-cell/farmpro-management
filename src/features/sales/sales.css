@@ -1,0 +1,902 @@
+.sales-page {
+  gap: 20px;
+}
+
+.sales-heading {
+  align-items: flex-start;
+}
+
+.sales-heading-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sales-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-block: 1px solid var(--line);
+}
+
+.sales-summary p {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+  margin: 0;
+  padding: 14px 18px 15px 0;
+}
+
+.sales-summary p + p {
+  padding-inline-start: 18px;
+  border-inline-start: 1px solid var(--line);
+}
+
+.sales-summary strong {
+  color: var(--ink-strong);
+  font-size: clamp(13px, 1.45vw, 18px);
+  font-variant-numeric: tabular-nums;
+  font-weight: 720;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.sales-summary span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.sales-records {
+  overflow: hidden;
+}
+
+.sales-filters {
+  grid-template-columns: minmax(210px, 1.7fr) minmax(150px, 0.9fr) repeat(2, minmax(135px, 0.72fr)) minmax(170px, 0.95fr);
+}
+
+.sales-date-filter {
+  display: grid !important;
+  min-width: 0;
+  min-height: 46px;
+  align-content: center;
+  gap: 0 !important;
+  padding: 2px 10px !important;
+}
+
+.sales-date-filter > span {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.sales-date-filter input {
+  min-height: 26px !important;
+  padding: 0 !important;
+  font-size: 13px !important;
+}
+
+.sales-table th:nth-child(n + 4):nth-child(-n + 7),
+.sales-table td:nth-child(n + 4):nth-child(-n + 7) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.sales-record-link {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+  color: var(--ink-strong);
+}
+
+.sales-record-link strong {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.sales-record-link span {
+  color: var(--muted);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.sales-amount {
+  color: var(--ink-strong) !important;
+  white-space: nowrap;
+}
+
+.sales-status {
+  display: inline-flex;
+  min-height: 27px;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 9px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.sales-status-unpaid {
+  border-color: color-mix(in srgb, var(--warning) 25%, var(--line));
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.sales-status-partial {
+  border-color: color-mix(in srgb, var(--info) 25%, var(--line));
+  background: var(--info-soft);
+  color: var(--info);
+}
+
+.sales-status-settled {
+  border-color: color-mix(in srgb, var(--brand) 24%, var(--line));
+  background: var(--brand-soft);
+  color: var(--brand-strong);
+}
+
+.sales-mobile-list {
+  display: none;
+}
+
+.sales-profile-heading {
+  align-items: center;
+}
+
+.sales-profile-heading h2 {
+  overflow-wrap: anywhere;
+}
+
+.sales-profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.sales-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-block: 1px solid var(--line);
+}
+
+.sales-facts > div,
+.sales-payment-balance > div {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+  padding: 15px 18px 16px 0;
+}
+
+.sales-facts > div + div,
+.sales-payment-balance > div + div {
+  padding-inline-start: 18px;
+  border-inline-start: 1px solid var(--line);
+}
+
+.sales-facts span,
+.sales-payment-balance span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.sales-facts strong,
+.sales-payment-balance strong {
+  color: var(--ink-strong);
+  font-size: clamp(13px, 1.45vw, 18px);
+  font-variant-numeric: tabular-nums;
+  font-weight: 720;
+  white-space: nowrap;
+}
+
+.sales-profile-grid {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1.45fr) minmax(270px, 0.8fr);
+  align-items: start;
+  gap: 16px;
+}
+
+.sales-profile-card {
+  min-width: 0;
+  padding: 19px 20px;
+  border-radius: 16px;
+}
+
+.sales-profile-card > header {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.sales-profile-card > header h3 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.sales-profile-card > header p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.sales-profile-card > header > svg {
+  flex: 0 0 auto;
+  color: var(--brand);
+}
+
+.sales-detail-lines,
+.sales-payment-list {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sales-detail-lines > li {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(150px, 1.45fr) repeat(3, minmax(100px, 0.7fr));
+  align-items: center;
+  gap: 12px;
+  padding: 13px 0;
+  border-top: 1px solid var(--line);
+}
+
+.sales-detail-lines > li > div {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+}
+
+.sales-detail-lines span,
+.sales-payment-list li > div > span {
+  color: var(--muted);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.sales-detail-lines strong,
+.sales-payment-list strong {
+  color: var(--ink-strong);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 680;
+  overflow-wrap: anywhere;
+}
+
+.sales-detail-line-source strong {
+  font-size: 14px;
+}
+
+.sales-detail-lines > li > div:not(:first-child) {
+  justify-items: end;
+  text-align: right;
+}
+
+.sales-document-facts {
+  display: grid;
+  gap: 0;
+  margin: 0;
+}
+
+.sales-document-facts > div {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+
+.sales-document-facts dt {
+  flex: 0 0 auto;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.sales-document-facts dd {
+  min-width: 0;
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 12px;
+  font-weight: 650;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.sales-notes,
+.sales-immutable-note {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.sales-notes > span {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.sales-notes p,
+.sales-immutable-note,
+.sales-empty-copy {
+  margin: 5px 0 0;
+  color: var(--muted-strong);
+  font-size: 12px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.sales-immutable-note {
+  color: var(--muted);
+}
+
+.sales-payment-history {
+  grid-column: 1 / -1;
+}
+
+.sales-payment-list > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 14px;
+  padding: 13px 0;
+  border-top: 1px solid var(--line);
+}
+
+.sales-payment-list > li > div {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 14px;
+}
+
+.sales-payment-list > li > div + div {
+  justify-content: flex-end;
+}
+
+.sales-empty-copy {
+  padding: 12px 0 2px;
+  border-top: 1px solid var(--line);
+}
+
+.sales-form {
+  max-width: 940px;
+  margin-inline: auto;
+}
+
+.sales-form .livestock-form-section > header h3 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.sales-form .livestock-field > label,
+.sales-payment-form .livestock-field > label {
+  color: var(--ink-strong);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.sales-form .livestock-field > label .sales-optional,
+.sales-payment-form .livestock-field > label .sales-optional {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.sales-required {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.sales-field-wide {
+  grid-column: 1 / -1;
+}
+
+.sales-form textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 90px;
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink-strong);
+  font: inherit;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.sales-form textarea:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.sales-form textarea[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+.sales-lines-heading {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.sales-lines-heading > div {
+  min-width: 0;
+}
+
+.sales-add-line {
+  min-height: 42px;
+  flex: 0 0 auto;
+  padding-inline: 12px;
+  font-size: 13px;
+}
+
+.sales-line-list {
+  display: grid;
+  gap: 12px;
+}
+
+.sales-line {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: var(--surface-soft);
+}
+
+.sales-line-top {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+
+.sales-line-top > strong {
+  color: var(--ink-strong);
+  font-size: 13px;
+}
+
+.sales-remove-line {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  gap: 6px;
+  padding: 0 9px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--danger);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.sales-remove-line:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--danger) 25%, var(--line));
+  background: var(--danger-soft);
+}
+
+.sales-remove-line:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.sales-line-fields {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 17px;
+}
+
+.sales-line-fields .livestock-field > label,
+.sales-payment-form .livestock-field > label {
+  color: var(--ink-strong);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.sales-line-fields .livestock-field select,
+.sales-line-fields .livestock-field input,
+.sales-payment-form .livestock-field input,
+.sales-payment-form .livestock-field select {
+  min-height: 48px;
+}
+
+.sales-source-availability {
+  color: var(--muted-strong) !important;
+}
+
+.sales-line-total {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  align-self: end;
+  min-height: 48px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.sales-line-total span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.sales-line-total strong {
+  color: var(--ink-strong);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+.sales-source-note {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 12px 13px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--surface-soft);
+  color: var(--muted-strong);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.sales-source-note svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: var(--warning);
+}
+
+.sales-source-note p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.sales-source-note a {
+  color: var(--brand-strong);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.sales-estimate {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 4px 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.sales-estimate span {
+  color: var(--muted-strong);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.sales-estimate strong {
+  color: var(--ink-strong);
+  font-size: 21px;
+  font-variant-numeric: tabular-nums;
+}
+
+.sales-estimate small {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.sales-inline-error {
+  align-items: center;
+}
+
+.sales-inline-error p {
+  margin: 0;
+}
+
+.sales-error-summary {
+  width: min(940px, 100%);
+  margin-inline: auto;
+}
+
+.sales-confirm-dialog {
+  width: min(560px, calc(100vw - 32px));
+}
+
+.sales-confirm-note {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-soft);
+}
+
+.sales-payment-balance {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-block: 1px solid var(--line);
+}
+
+.sales-payment-form {
+  max-width: 780px;
+  margin-inline: auto;
+}
+
+.sales-payment-form .livestock-form-section > header h3 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+@media (max-width: 1120px) {
+  .sales-filters {
+    grid-template-columns: minmax(200px, 1.4fr) repeat(2, minmax(140px, 0.8fr));
+  }
+}
+
+@media (max-width: 920px) {
+  .sales-profile-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sales-payment-history {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 680px) {
+  .sales-heading,
+  .sales-profile-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .sales-heading > .button {
+    width: 100%;
+  }
+
+  .sales-heading-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .sales-heading-actions > .button {
+    width: 100%;
+  }
+
+  .sales-summary,
+  .sales-facts,
+  .sales-payment-balance {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sales-summary p,
+  .sales-facts > div,
+  .sales-payment-balance > div {
+    padding: 12px 10px 12px 0;
+  }
+
+  .sales-summary p:nth-child(odd),
+  .sales-facts > div:nth-child(odd),
+  .sales-payment-balance > div:nth-child(odd) {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+
+  .sales-summary p:nth-child(even),
+  .sales-facts > div:nth-child(even),
+  .sales-payment-balance > div:nth-child(even) {
+    padding-inline-start: 12px;
+    border-inline-start: 1px solid var(--line);
+  }
+
+  .sales-profile-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .sales-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sales-filters > .livestock-search {
+    grid-column: 1 / -1;
+  }
+
+  .sales-filters > .livestock-sort {
+    grid-column: 1 / -1;
+  }
+
+  .sales-table-wrap {
+    display: none;
+  }
+
+  .sales-mobile-list {
+    display: grid;
+    margin: 0;
+    padding: 0 14px 14px;
+    list-style: none;
+  }
+
+  .sales-mobile-list li + li {
+    border-top: 1px solid var(--line);
+  }
+
+  .sales-mobile-record {
+    display: grid;
+    min-width: 0;
+    gap: 7px;
+    padding: 14px 2px;
+    color: var(--muted);
+    font-size: 12px;
+  }
+
+  .sales-mobile-title {
+    display: flex;
+    min-width: 0;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .sales-mobile-title > strong {
+    min-width: 0;
+    color: var(--ink-strong);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+
+  .sales-mobile-amount {
+    display: flex;
+    min-width: 0;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 5px;
+    border-top: 1px solid var(--line);
+  }
+
+  .sales-mobile-amount > strong {
+    color: var(--ink-strong);
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .sales-mobile-amount > span {
+    color: var(--muted);
+    font-size: 11px;
+    text-align: right;
+  }
+
+  .sales-detail-lines > li {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 14px;
+  }
+
+  .sales-detail-lines > li > div:not(:first-child) {
+    justify-items: start;
+    text-align: left;
+  }
+
+  .sales-detail-line-source {
+    grid-column: 1 / -1;
+  }
+
+  .sales-payment-list > li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+  }
+
+  .sales-payment-list > li > div + div {
+    justify-content: space-between;
+  }
+
+  .sales-line-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sales-line-total {
+    align-self: auto;
+  }
+
+  .sales-lines-heading {
+    align-items: flex-start;
+  }
+
+  .sales-lines-heading .sales-add-line {
+    width: auto;
+  }
+
+  .sales-form .livestock-form-section,
+  .sales-payment-form .livestock-form-section {
+    padding: 18px 16px;
+  }
+
+  .sales-form .livestock-form-actions,
+  .sales-payment-form .livestock-form-actions {
+    padding: 4px 16px 18px;
+  }
+
+  .sales-form .livestock-form-actions .button,
+  .sales-payment-form .livestock-form-actions .button {
+    flex: 1 1 auto;
+  }
+
+  .sales-profile-card {
+    padding: 17px 16px;
+  }
+}
+
+@media (max-width: 440px) {
+  .sales-summary strong,
+  .sales-facts strong,
+  .sales-payment-balance strong {
+    font-size: 14px;
+  }
+
+  .sales-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sales-filters > .livestock-search,
+  .sales-filters > .livestock-sort {
+    grid-column: auto;
+  }
+
+  .sales-date-filter {
+    grid-template-columns: 44px minmax(0, 1fr) !important;
+    align-items: center;
+    gap: 8px !important;
+  }
+
+  .sales-date-filter input {
+    min-height: 36px !important;
+  }
+
+  .sales-lines-heading {
+    flex-direction: column;
+  }
+
+  .sales-lines-heading .sales-add-line {
+    width: 100%;
+  }
+
+  .sales-profile-actions .button {
+    flex: 1 1 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sales-page *,
+  .sales-page *::before,
+  .sales-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

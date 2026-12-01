@@ -1,0 +1,953 @@
+.livestock-page {
+  display: grid;
+  min-width: 0;
+  gap: 22px;
+}
+
+.livestock-demo-banner,
+.livestock-error,
+.livestock-success {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: var(--surface);
+  color: var(--muted-strong);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.livestock-demo-banner {
+  border-color: color-mix(in srgb, var(--warning) 24%, var(--line));
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.livestock-demo-banner svg,
+.livestock-error > svg,
+.livestock-success > svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+}
+
+.livestock-demo-banner p,
+.livestock-error p,
+.livestock-success p {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.livestock-demo-banner strong {
+  font-weight: 750;
+}
+
+.livestock-heading {
+  display: flex;
+  min-width: 0;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.livestock-heading > div {
+  min-width: 0;
+}
+
+.livestock-heading h2,
+.animal-profile-heading h2 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.livestock-heading p,
+.animal-profile-title p {
+  max-width: 62ch;
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.livestock-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-block: 1px solid var(--line);
+}
+
+.livestock-summary p {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+  margin: 0;
+  padding: 13px 18px 14px 0;
+}
+
+.livestock-summary p + p {
+  padding-inline-start: 18px;
+  border-inline-start: 1px solid var(--line);
+}
+
+.livestock-summary strong {
+  color: var(--ink-strong);
+  font-size: 21px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 720;
+  line-height: 1.15;
+}
+
+.livestock-summary span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.livestock-records,
+.livestock-form,
+.animal-facts,
+.animal-history-section,
+.livestock-death-form {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.livestock-records {
+  overflow: hidden;
+}
+
+.livestock-records-heading,
+.animal-section-heading {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.livestock-records-heading {
+  padding: 18px 20px 14px;
+}
+
+.livestock-records-heading h3,
+.animal-section-heading h3,
+.livestock-form-section h3,
+.livestock-death-form h3,
+.livestock-error h3,
+.livestock-empty h3,
+.livestock-no-results h4 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.livestock-records-heading p,
+.animal-section-heading p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.livestock-records-heading > svg,
+.animal-section-heading > svg {
+  flex: 0 0 auto;
+  color: var(--brand);
+}
+
+.livestock-filters {
+  display: grid;
+  grid-template-columns: minmax(200px, 1.6fr) repeat(3, minmax(135px, 1fr));
+  gap: 9px;
+  padding: 0 20px 16px;
+}
+
+.livestock-filters > label {
+  display: flex;
+  min-width: 0;
+  min-height: 46px;
+  align-items: center;
+  gap: 9px;
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.livestock-filters select,
+.livestock-filters input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--ink-strong);
+  font-size: 14px;
+}
+
+.livestock-filters select {
+  cursor: pointer;
+}
+
+.livestock-filters input::placeholder {
+  color: var(--muted);
+  opacity: 0.9;
+}
+
+.livestock-filters > label:focus-within {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--brand) 18%, transparent);
+}
+
+.livestock-search > svg,
+.livestock-sort > svg {
+  flex: 0 0 auto;
+}
+
+.livestock-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-top: 1px solid var(--line);
+}
+
+.livestock-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.livestock-table th {
+  padding: 11px 16px;
+  background: var(--surface-soft);
+  color: var(--muted-strong);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  white-space: nowrap;
+}
+
+.livestock-table th:first-child,
+.livestock-table td:first-child {
+  padding-inline-start: 20px;
+}
+
+.livestock-table td {
+  padding: 13px 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted-strong);
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.livestock-table tbody tr:first-child td {
+  border-top: 0;
+}
+
+.animal-record-link {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+  color: var(--ink-strong);
+}
+
+.animal-record-link strong,
+.animal-mobile-main strong {
+  overflow-wrap: anywhere;
+  font-weight: 690;
+}
+
+.animal-record-link span,
+.animal-mobile-main > span {
+  color: var(--muted);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.animal-open-link,
+.livestock-secondary-link,
+.livestock-back-link {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 7px;
+  color: var(--brand);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.animal-open-link:hover,
+.livestock-secondary-link:hover,
+.livestock-back-link:hover {
+  color: var(--brand-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.animal-status {
+  display: inline-flex;
+  min-height: 26px;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 9px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.animal-status-active {
+  border-color: color-mix(in srgb, var(--brand) 20%, var(--line));
+  background: var(--info-soft);
+  color: var(--info);
+}
+
+.animal-status-sold {
+  border-color: var(--line-strong);
+  background: var(--surface-soft);
+  color: var(--muted-strong);
+}
+
+.animal-status-dead {
+  border-color: color-mix(in srgb, var(--danger) 23%, var(--line));
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.livestock-mobile-list {
+  display: none;
+}
+
+.livestock-pagination {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.livestock-pagination > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.livestock-pagination > div > span {
+  color: var(--muted-strong);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.livestock-pagination .button {
+  min-height: 40px;
+  padding-inline: 12px;
+  font-size: 12px;
+}
+
+.livestock-no-results {
+  display: grid;
+  justify-items: start;
+  gap: 5px;
+  padding: 26px 20px 28px;
+  border-top: 1px solid var(--line);
+}
+
+.livestock-no-results p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.livestock-no-results .text-link {
+  min-height: 40px;
+  margin-top: 3px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--brand);
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.livestock-empty {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 44px 24px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 16px;
+  background: var(--surface);
+  text-align: center;
+}
+
+.livestock-empty-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 15px;
+  background: var(--surface-green);
+  color: var(--brand);
+}
+
+.livestock-empty > p {
+  max-width: 52ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.livestock-loading {
+  display: grid;
+  gap: 11px;
+  padding: 21px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.livestock-skeleton {
+  display: block;
+  width: 72%;
+  height: 17px;
+  border-radius: 6px;
+  background: var(--surface-soft);
+  animation: livestock-shimmer 1.3s ease-in-out infinite alternate;
+}
+
+.livestock-skeleton-wide {
+  width: 100%;
+  height: 44px;
+}
+
+@keyframes livestock-shimmer {
+  to { opacity: 0.55; }
+}
+
+.livestock-error {
+  align-items: center;
+  border-color: color-mix(in srgb, var(--danger) 25%, var(--line));
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.livestock-error > div {
+  min-width: 0;
+  flex: 1;
+}
+
+.livestock-error h3 {
+  color: var(--danger);
+}
+
+.livestock-error p {
+  margin-top: 4px;
+}
+
+.livestock-error .button {
+  flex: 0 0 auto;
+}
+
+.livestock-back-link {
+  width: fit-content;
+  min-height: 32px;
+}
+
+.livestock-form-heading {
+  margin-top: -12px;
+}
+
+.livestock-form {
+  display: grid;
+  gap: 0;
+  overflow: hidden;
+}
+
+.livestock-form-section {
+  display: grid;
+  gap: 18px;
+  padding: 21px 23px;
+}
+
+.livestock-form-section + .livestock-form-section {
+  border-top: 1px solid var(--line);
+}
+
+.livestock-form-section > header p,
+.livestock-death-form > div > p {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.livestock-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px 20px;
+}
+
+.livestock-field {
+  display: grid;
+  min-width: 0;
+  align-content: start;
+  gap: 6px;
+}
+
+.livestock-field label {
+  color: var(--ink-strong);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.livestock-field input,
+.livestock-field select {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink-strong);
+  font-size: 16px;
+}
+
+.livestock-field input[aria-invalid="true"],
+.livestock-field select[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+.livestock-field-help,
+.livestock-field-error {
+  min-height: 18px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.livestock-field-error {
+  color: var(--danger);
+}
+
+.livestock-form-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 23px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted-strong);
+}
+
+.livestock-form-note svg {
+  flex: 0 0 auto;
+  color: var(--brand);
+}
+
+.livestock-form-note p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.livestock-form-actions,
+.animal-profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 9px;
+}
+
+.livestock-form-actions {
+  padding: 5px 23px 22px;
+}
+
+.button-danger-secondary {
+  border-color: color-mix(in srgb, var(--danger) 35%, var(--line));
+  background: var(--surface);
+  color: var(--danger);
+}
+
+.button-danger-secondary:hover {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+}
+
+.button-danger {
+  background: var(--danger);
+  color: var(--surface);
+}
+
+.button-danger:hover:not(:disabled) {
+  filter: brightness(0.94);
+}
+
+.livestock-success {
+  border-color: color-mix(in srgb, var(--brand) 23%, var(--line));
+  background: var(--info-soft);
+  color: var(--info);
+}
+
+.animal-profile-heading {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.animal-profile-title {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 15px;
+}
+
+.animal-profile-mark {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 16px;
+  background: var(--surface-green);
+  color: var(--brand);
+}
+
+.animal-profile-title > div {
+  min-width: 0;
+}
+
+.animal-profile-actions {
+  justify-content: flex-end;
+}
+
+.animal-facts {
+  padding: 20px 22px 15px;
+}
+
+.animal-section-heading {
+  margin-bottom: 18px;
+}
+
+.animal-facts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 22px;
+  margin: 0;
+}
+
+.animal-facts-grid > div {
+  min-width: 0;
+}
+
+.animal-facts-grid dt {
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.animal-facts-grid dd {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 14px;
+  font-weight: 620;
+  overflow-wrap: anywhere;
+}
+
+.animal-status-note {
+  margin: 18px 0 0;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.animal-history {
+  display: grid;
+  gap: 15px;
+}
+
+.animal-history-section {
+  padding: 19px 22px;
+}
+
+.animal-history-list {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.animal-history-list li {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 13px 0;
+  border-top: 1px solid var(--line);
+}
+
+.animal-history-list li > div {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+}
+
+.animal-history-list strong {
+  color: var(--ink-strong);
+  font-size: 13px;
+  font-weight: 690;
+  overflow-wrap: anywhere;
+}
+
+.animal-history-list span {
+  color: var(--muted-strong);
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.animal-history-list time {
+  flex: 0 0 auto;
+  color: var(--muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.livestock-history-empty {
+  margin: 0;
+  padding: 12px 0 3px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.livestock-death-form {
+  display: grid;
+  gap: 16px;
+  padding: 20px 22px;
+  border-color: color-mix(in srgb, var(--danger) 28%, var(--line));
+}
+
+.livestock-death-form form {
+  display: grid;
+  gap: 18px;
+}
+
+.livestock-death-form .livestock-form-actions {
+  padding: 0;
+}
+
+.livestock-secondary-link {
+  justify-self: start;
+}
+
+@media (max-width: 920px) {
+  .livestock-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .livestock-search {
+    grid-column: 1 / -1;
+  }
+
+  .animal-profile-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .animal-profile-actions {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 680px) {
+  .livestock-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .livestock-heading > .button {
+    width: 100%;
+  }
+
+  .livestock-summary p {
+    padding-inline-end: 8px;
+  }
+
+  .livestock-summary p + p {
+    padding-inline-start: 10px;
+  }
+
+  .livestock-summary strong {
+    font-size: 19px;
+  }
+
+  .livestock-records-heading {
+    padding-inline: 15px;
+  }
+
+  .livestock-filters {
+    padding-inline: 15px;
+  }
+
+  .livestock-pagination {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-inline: 15px;
+  }
+
+  .livestock-pagination > div {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .livestock-table-wrap {
+    display: none;
+  }
+
+  .livestock-mobile-list {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+    list-style: none;
+  }
+
+  .livestock-mobile-list li + li {
+    border-top: 1px solid var(--line);
+  }
+
+  .livestock-mobile-list a {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 7px 10px;
+    padding: 14px 15px;
+  }
+
+  .animal-mobile-main {
+    display: grid;
+    min-width: 0;
+    gap: 3px;
+    color: var(--ink-strong);
+    font-size: 14px;
+  }
+
+  .animal-mobile-date {
+    grid-column: 1 / -1;
+    color: var(--muted);
+    font-size: 12px;
+  }
+
+  .livestock-form-section {
+    padding: 18px 16px;
+  }
+
+  .livestock-form-note {
+    margin-inline: 16px;
+  }
+
+  .livestock-form-actions {
+    padding: 5px 16px 17px;
+  }
+
+  .livestock-form-actions .button {
+    flex: 1 1 auto;
+  }
+
+  .animal-facts,
+  .animal-history-section,
+  .livestock-death-form {
+    padding: 17px 16px;
+  }
+
+  .animal-facts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .livestock-error {
+    flex-wrap: wrap;
+  }
+
+  .livestock-error .button {
+    margin-inline-start: 30px;
+  }
+}
+
+@media (max-width: 440px) {
+  .livestock-page {
+    gap: 17px;
+  }
+
+  .livestock-heading h2,
+  .animal-profile-heading h2 {
+    font-size: 25px;
+  }
+
+  .livestock-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .livestock-search {
+    grid-column: auto;
+  }
+
+  .livestock-form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .animal-profile-actions {
+    width: 100%;
+  }
+
+  .animal-profile-actions .button {
+    flex: 1 1 auto;
+  }
+
+  .animal-history-list li {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .animal-facts-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .livestock-skeleton {
+    animation: none;
+  }
+}

@@ -1,0 +1,753 @@
+.poultry-demo-banner {
+  border-color: color-mix(in srgb, var(--warning) 24%, var(--line));
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.poultry-heading h2 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.poultry-heading p {
+  max-width: 62ch;
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.poultry-records-heading > div {
+  min-width: 0;
+}
+
+.poultry-records-heading h3,
+.poultry-history-heading h3 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.poultry-records-heading p,
+.poultry-history-heading p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.poultry-summary strong,
+.poultry-current-count strong,
+.poultry-pagination > span {
+  font-variant-numeric: tabular-nums;
+}
+
+.poultry-filters {
+  grid-template-columns: minmax(200px, 1.6fr) repeat(3, minmax(135px, 1fr)) minmax(175px, 1.2fr);
+}
+
+.poultry-record-link {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+  color: var(--ink-strong);
+}
+
+.poultry-record-link strong,
+.poultry-mobile-main strong {
+  overflow-wrap: anywhere;
+  font-weight: 690;
+}
+
+.poultry-record-link span,
+.poultry-mobile-main > span {
+  color: var(--muted);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.poultry-count {
+  color: var(--ink-strong);
+  font-variant-numeric: tabular-nums;
+}
+
+.poultry-open-link {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  color: var(--brand);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.poultry-open-link:hover,
+.poultry-back-link:hover {
+  color: var(--brand-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.poultry-status {
+  display: inline-flex;
+  min-height: 26px;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 9px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.poultry-status-in-flock {
+  border-color: color-mix(in srgb, var(--brand) 20%, var(--line));
+  background: var(--info-soft);
+  color: var(--info);
+}
+
+.poultry-status-depleted {
+  border-color: var(--line-strong);
+  background: var(--surface-soft);
+  color: var(--muted-strong);
+}
+
+.poultry-mobile-list {
+  display: none;
+}
+
+.poultry-mobile-list a {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 7px 10px;
+  padding: 14px 15px;
+}
+
+.poultry-mobile-main {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+  color: var(--ink-strong);
+  font-size: 14px;
+}
+
+.poultry-mobile-count {
+  grid-column: 1 / -1;
+  color: var(--muted-strong);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.poultry-mobile-count strong {
+  color: var(--ink-strong);
+}
+
+.poultry-mobile-date {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.poultry-no-results {
+  display: grid;
+  justify-items: start;
+  gap: 5px;
+  padding: 26px 20px 28px;
+  border-top: 1px solid var(--line);
+}
+
+.poultry-no-results h4 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 15px;
+}
+
+.poultry-no-results p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.poultry-no-results .text-link {
+  min-height: 40px;
+  margin-top: 3px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--brand);
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.poultry-pagination > div > span {
+  color: var(--muted-strong);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.poultry-back-link {
+  width: fit-content;
+}
+
+.poultry-form-heading {
+  margin-top: -12px;
+}
+
+.poultry-field input[readonly] {
+  border-style: dashed;
+  background: var(--surface-soft);
+  color: var(--muted-strong);
+  cursor: not-allowed;
+}
+
+.poultry-field input[aria-invalid="true"],
+.poultry-field select[aria-invalid="true"],
+.poultry-field textarea[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+.poultry-field textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 88px;
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink-strong);
+  font-size: 16px;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.poultry-field textarea:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.poultry-field-help,
+.poultry-field-error {
+  min-height: 18px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.poultry-field-error {
+  color: var(--danger);
+}
+
+.poultry-info-note {
+  margin: 0 23px;
+}
+
+.poultry-info-note p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.poultry-error-summary {
+  padding: 14px 17px;
+  border: 1px solid color-mix(in srgb, var(--danger) 30%, var(--line));
+  border-radius: 13px;
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.poultry-error-summary:focus {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.poultry-error-summary ul {
+  display: grid;
+  gap: 3px;
+  margin: 7px 0 0;
+  padding-inline-start: 20px;
+}
+
+.poultry-error-summary a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.poultry-current-count {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-block: 1px solid var(--line);
+}
+
+.poultry-current-count > div {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+  padding: 13px 18px 14px 0;
+}
+
+.poultry-current-count > div + div {
+  padding-inline-start: 18px;
+  border-inline-start: 1px solid var(--line);
+}
+
+.poultry-current-count span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.poultry-current-count strong {
+  color: var(--ink-strong);
+  font-size: 17px;
+  font-weight: 680;
+  overflow-wrap: anywhere;
+}
+
+.poultry-profile-title {
+  display: flex;
+  min-width: 0;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.poultry-profile-title > div {
+  min-width: 0;
+}
+
+.poultry-profile-title h2 {
+  margin: 4px 0 0;
+  color: var(--ink-strong);
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.poultry-profile-title p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.poultry-profile-actions {
+  justify-content: flex-end;
+}
+
+.poultry-profile-count {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.poultry-event-current-count {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.poultry-history-grid {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.poultry-history-section:first-child {
+  grid-column: 1 / -1;
+}
+
+.poultry-history-heading {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.poultry-history-heading > div {
+  min-width: 0;
+}
+
+.poultry-history-heading > span {
+  flex: 0 0 auto;
+  color: var(--muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.poultry-history-empty {
+  margin: 0;
+  padding: 12px 0 3px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.poultry-event-list,
+.poultry-history-list {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.poultry-event-list li {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: 12px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.poultry-event-copy {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+}
+
+.poultry-event-copy strong,
+.poultry-history-list strong {
+  color: var(--ink-strong);
+  font-size: 13px;
+  font-weight: 690;
+  overflow-wrap: anywhere;
+}
+
+.poultry-event-copy span,
+.poultry-history-list span {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.poultry-event-mark {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--brand);
+}
+
+.poultry-event-mark-decrease {
+  background: var(--danger);
+}
+
+.poultry-change-negative,
+.poultry-change-positive {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.poultry-change-negative {
+  color: var(--danger);
+}
+
+.poultry-change-positive {
+  color: var(--info);
+}
+
+.poultry-history-list li {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.poultry-history-list li > div {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.poultry-history-list li > div > span {
+  flex: 0 0 auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.poultry-history-list p {
+  margin: 0;
+  color: var(--muted-strong);
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.poultry-history-detail {
+  color: var(--muted) !important;
+}
+
+.poultry-profile-footnote {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.poultry-profile-footnote svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: var(--brand);
+}
+
+.poultry-confirm-dialog {
+  width: min(480px, calc(100vw - 32px));
+  max-width: 100%;
+  max-height: min(82dvh, 700px);
+  padding: 0;
+  overflow: auto;
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-md);
+}
+
+.poultry-confirm-dialog::backdrop {
+  background: rgb(7 14 10 / 58%);
+}
+
+.poultry-dialog-content {
+  display: grid;
+  gap: 12px;
+  padding: 24px;
+}
+
+.poultry-dialog-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.poultry-dialog-content h3 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.poultry-dialog-content > p {
+  margin: 0;
+  color: var(--muted-strong);
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.poultry-confirm-summary {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  border-block: 1px solid var(--line);
+}
+
+.poultry-confirm-summary > div {
+  display: grid;
+  grid-template-columns: minmax(85px, 0.6fr) minmax(0, 1.4fr);
+  gap: 14px;
+  padding: 9px 0;
+}
+
+.poultry-confirm-summary > div + div {
+  border-top: 1px solid var(--line);
+}
+
+.poultry-confirm-summary dt {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.poultry-confirm-summary dd {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 13px;
+  font-weight: 620;
+  overflow-wrap: anywhere;
+}
+
+.poultry-dialog-error {
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, var(--danger) 25%, var(--line));
+  border-radius: 10px;
+  background: var(--danger-soft);
+  color: var(--danger) !important;
+}
+
+.poultry-dialog-help {
+  color: var(--warning) !important;
+}
+
+.poultry-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 9px;
+  padding-top: 3px;
+}
+
+@media (max-width: 920px) {
+  .poultry-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .poultry-search {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 680px) {
+  .poultry-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .poultry-search,
+  .poultry-sort {
+    grid-column: auto;
+  }
+
+  .poultry-heading > .button {
+    width: 100%;
+  }
+
+  .poultry-summary p {
+    padding-inline-end: 8px;
+  }
+
+  .poultry-summary p + p {
+    padding-inline-start: 10px;
+  }
+
+  .poultry-summary strong {
+    font-size: 19px;
+  }
+
+  .poultry-records-heading {
+    padding-inline: 15px;
+  }
+
+  .poultry-filters {
+    padding-inline: 15px;
+  }
+
+  .poultry-sort {
+    grid-column: 1 / -1;
+  }
+
+  .poultry-table-wrap {
+    display: none;
+  }
+
+  .poultry-mobile-list {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+    list-style: none;
+  }
+
+  .poultry-mobile-list li + li {
+    border-top: 1px solid var(--line);
+  }
+
+  .poultry-current-count {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .poultry-current-count > div {
+    padding: 12px 12px 12px 0;
+  }
+
+  .poultry-current-count > div + div {
+    padding-inline-start: 12px;
+  }
+
+  .poultry-current-count > div:nth-child(3) {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .poultry-current-count > div:nth-child(4) {
+    border-top: 1px solid var(--line);
+  }
+
+  .poultry-profile-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .poultry-profile-actions {
+    justify-content: stretch;
+  }
+
+  .poultry-profile-actions .button {
+    flex: 1 1 0;
+  }
+
+  .poultry-history-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .poultry-history-section:first-child {
+    grid-column: auto;
+  }
+
+  .poultry-info-note {
+    margin-inline: 16px;
+  }
+
+  .poultry-form-actions {
+    padding: 5px 16px 17px;
+  }
+
+  .poultry-form-actions .button {
+    flex: 1 1 auto;
+  }
+
+  .poultry-dialog-content {
+    padding: 20px 17px;
+  }
+
+  .poultry-dialog-actions {
+    flex-direction: column-reverse;
+  }
+
+  .poultry-dialog-actions .button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .poultry-page *,
+  .poultry-page *::before,
+  .poultry-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
